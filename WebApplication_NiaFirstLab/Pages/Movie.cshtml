@@ -1,0 +1,13 @@
+﻿@page
+@model WebApplication_NiaFirstLab.Pages.MovieModel
+@{
+    ViewData["Title"] = "Movie page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Hello</h1>
+    <p>@DateTime.Now</p>
+    <p>@Random.Shared.Next(1, 101)</p>
+    <p>@Model.RandomNumber</p>
+    <p>@Model.FruitOfTheDay</p>
+</div>
